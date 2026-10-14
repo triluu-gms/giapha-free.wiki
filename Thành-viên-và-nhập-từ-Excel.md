@@ -1,5 +1,3 @@
-# Thành viên và nhập từ Excel
-
 ## Trang Thành viên
 
 Trang **Thành viên** liệt kê mọi người trong cây đang chọn, xếp theo họ tên, kèm giới tính, ngày sinh, ngày mất (theo lịch của cây) và nơi sinh.
