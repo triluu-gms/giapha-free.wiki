@@ -1,5 +1,3 @@
-# Thêm và sửa thông tin
-
 > Bạn cần quyền **chủ sở hữu**, **quản trị viên** hoặc **được chỉnh sửa** để thêm và sửa. Người **chỉ xem** vẫn xem được mọi thông tin. Xem [Chia sẻ và phân quyền](Chia-se-va-phan-quyen).
 
 ## Khung thông tin của một người
