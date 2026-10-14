@@ -1,5 +1,3 @@
-# Xem cây gia phả
-
 Trang **Cây gia phả** là trang chính: bên trái là sơ đồ cây, bên phải là thông tin của người bạn chọn.
 
 ![Trang cây gia phả, đang xem quanh Nguyễn Văn An](images/02-trang-cay.png)
