@@ -1,5 +1,3 @@
-# Bắt đầu
-
 ## 1. Tạo tài khoản hoặc đăng nhập
 
 Mở trang web, bạn sẽ thấy màn hình đăng nhập.
