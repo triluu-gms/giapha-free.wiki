@@ -1,3 +1,5 @@
+## Nhắc ngày giỗ
+
 Ứng dụng có thể gửi **email nhắc trước ngày giỗ** của những người bạn chọn. Mọi thành viên đều dùng được, kể cả người **chỉ xem**. Mỗi người tự chọn cho mình.
 
 ## 1. Chọn người cần nhắc
