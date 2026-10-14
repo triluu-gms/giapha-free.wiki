@@ -48,7 +48,10 @@ Có: dùng **Tải về → PDF** (hoặc **Ảnh**) ở góc trên bên phải 
 
 ### Tôi muốn đổi email hoặc xóa tài khoản.
 
-Hiện ứng dụng chưa có chức năng này. Hãy liên hệ người quản lý trang. Nếu bạn là chủ một cây, hãy **chuyển quyền sở hữu** cây cho người thân trước, để cây không mất theo tài khoản.
+Cả hai đều có trong **Tài khoản của tôi** (bấm vào tên của bạn ở góc trên bên phải):
+
+- **Đổi email:** nhập địa chỉ mới, rồi bấm vào liên kết xác nhận gửi tới địa chỉ đó. Xem [Đổi email](Cai-dat-va-tai-khoan#đổi-email).
+- **Xóa tài khoản:** xóa luôn các cây bạn làm chủ. Nếu người thân còn dùng cây của bạn, hãy **chuyển quyền sở hữu** cho họ trước để cây không mất theo. Xem [Xóa tài khoản](Cai-dat-va-tai-khoan#xóa-tài-khoản).
 
 ### Ứng dụng có tiếng Anh không?
 

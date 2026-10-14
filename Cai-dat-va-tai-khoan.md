@@ -48,6 +48,23 @@ Bấm vào **tên của bạn** ở góc trên bên phải.
 - Tài khoản đăng nhập bằng **Google hoặc GitHub** chưa có mật khẩu: bấm **Gửi email liên kết để thêm mật khẩu** nếu muốn đăng nhập thêm bằng email và mật khẩu.
 - **Nhắc ngày giỗ:** xem [Nhắc ngày giỗ](Nhac-ngay-gio).
 
+### Đổi email
+
+1. Ở mục **Đổi email**, nhập **Địa chỉ email mới** (và **mật khẩu hiện tại**, nếu tài khoản có mật khẩu).
+2. Bấm **Gửi liên kết xác nhận**. Ứng dụng gửi một liên kết tới **địa chỉ mới**, đồng thời gửi email báo cho **địa chỉ cũ**.
+3. Mở hộp thư mới và bấm vào liên kết trong vòng 24 giờ. Từ lúc đó tài khoản dùng email mới.
+
+Trước khi xác nhận, email cũ vẫn dùng bình thường; trang sẽ ghi *Đang chờ xác nhận …* kèm nút **Hủy đổi email**. Các cây gia phả, quyền truy cập và nhắc ngày giỗ đều đi theo tài khoản; đăng nhập bằng Google, GitHub vẫn như cũ.
+
+> Nếu bạn nhận được email báo đổi địa chỉ mà không phải do bạn yêu cầu: đăng nhập, bấm **Hủy đổi email**, rồi **đổi mật khẩu**.
+
+### Xóa tài khoản
+
+Mục **Xóa tài khoản** ở cuối trang. Xóa tài khoản sẽ xóa luôn **mọi cây bạn làm chủ** (cùng toàn bộ người, quan hệ, ảnh) đối với tất cả mọi người, và bạn rời khỏi các cây người khác chia sẻ với bạn. **Không hoàn tác được.**
+
+- Nếu có cây của bạn đang được người khác dùng, trang liệt kê các cây đó. Muốn giữ cây cho họ, hãy **Chuyển quyền sở hữu** trước (trang [Chia sẻ](Chia-se-va-phan-quyen#chuyển-quyền-sở-hữu)).
+- Bấm **Xóa tài khoản của tôi…**, nhập **mật khẩu hiện tại** (tài khoản Google, GitHub thì **gõ địa chỉ email** của bạn), rồi bấm **Xóa vĩnh viễn tài khoản**.
+
 **Đăng xuất:** nút **Đăng xuất** ở góc trên bên phải (trên điện thoại: trong menu **☰**).
 
 **Tiếp theo:** [Dùng trên điện thoại](Dung-tren-dien-thoai)
