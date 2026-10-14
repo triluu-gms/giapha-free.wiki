@@ -1,6 +1,6 @@
 ## Cây gia phả
 
-### - [Trang chủ](Trang-chủ)
+### - [Trang chủ](Home)
 ### - [Bắt đầu](Bắt-đầu)
 ### - [Xem cây gia phả](Xem-cây-gia-phả)
 ### - [Thêm và sửa thông tin](Thêm-và-sửa-thông-tin)
