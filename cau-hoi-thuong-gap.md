@@ -1,3 +1,5 @@
+## Câu hỏi thường gặp
+
 ### Ai xem được cây gia phả của tôi?
 
 Chỉ bạn và những người bạn **mời** qua trang [Chia sẻ](Chia-se-va-phan-quyen). Không có trang nào liệt kê các tài khoản hay các cây, và ảnh tải lên cũng chỉ thành viên của cây mới mở được.
