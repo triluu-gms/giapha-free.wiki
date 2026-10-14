@@ -1,5 +1,3 @@
-# Dùng trên điện thoại
-
 Không cần cài ứng dụng: mở trang web bằng trình duyệt trên điện thoại (Safari, Chrome…). Mọi chức năng đều có, giao diện được sắp lại cho màn hình nhỏ.
 
 <table>
