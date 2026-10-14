@@ -1,3 +1,4 @@
+## Chia sẻ và phân quyền
 Cây của bạn là **riêng tư**: chỉ những người bạn mời mới thấy. Mỗi người được mời có một **quyền** trong cây đó.
 
 ## Các quyền
