@@ -1,4 +1,4 @@
-## Trang Cài đặt
+### Trang Cài đặt
 
 ![Trang Cài đặt](images/12-cai-dat.png)
 
