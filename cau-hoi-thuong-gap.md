@@ -44,7 +44,14 @@ Không có giới hạn cứng. Với gia đình vài trăm người, hãy dùng
 
 ### Tôi có thể in cây gia phả không?
 
-Có: dùng **Tải về → PDF** (hoặc **Ảnh**) ở góc trên bên phải sơ đồ, rồi in tệp đó và chọn *Vừa với trang*. Muốn in một nhánh, hãy *xem quanh* người đứng đầu nhánh trước. Xem [Tải cây về để in](Xem-cay-gia-pha#tải-cây-về-để-in).
+Có, theo hai cách, đều ở ô **Tải về** góc trên bên phải sơ đồ:
+
+- **PDF** (hoặc **Ảnh**): in cây đúng như trên màn hình. In tệp đó và chọn *Vừa với trang*. Muốn in một nhánh, hãy *xem quanh* người đứng đầu nhánh trước. Xem [Tải cây về để in](Xem-cay-gia-pha#tải-cây-về-để-in).
+- **Phả đồ**: in cây lên khung phả đồ trang trí của bạn, các đời đầu ô rộng hơn, có thể in từng chi. Xem [In phả đồ](In-pha-do).
+
+### Ảnh nền phả đồ tôi chọn, người khác trong cây có thấy không?
+
+Chỉ khi **chủ sở hữu** hoặc **quản trị viên** bấm **Lưu cho mọi người trong cây**: khi đó ảnh nền, vị trí tiêu đề và cây, các màu và độ rộng ô được lưu cho cả cây. Nếu bạn là thành viên khác, ảnh bạn chọn chỉ dùng cho bản tải về của bạn và không gửi lên máy chủ. Xem [Lưu cho mọi người trong cây](In-pha-do#lưu-cho-mọi-người-trong-cây).
 
 ### Tôi muốn đổi email hoặc xóa tài khoản.
 

@@ -15,6 +15,7 @@
 - **Cùng nhau làm gia phả:** mời người thân xem hoặc cùng chỉnh sửa, có thể giới hạn mỗi người chỉ sửa nhánh của mình.
 - **Ảnh chân dung:** chụp bằng điện thoại (kể cả chụp lại ảnh cũ), cắt, xoay, chỉnh thẳng ngay trên trang.
 - **Nhập từ Excel** cả danh sách dài, và **tải cây về** dưới dạng ảnh hoặc PDF để in.
+- **In phả đồ** trên 5 nền mẫu có sẵn (truyền thống và hiện đại) hoặc khung trang trí của riêng bạn: chọn màu ô, độ rộng ô từng đời, in cả họ hoặc từng chi.
 - **Riêng tư:** chỉ bạn và những người bạn mời mới thấy cây của bạn.
 
 ## Đọc theo thứ tự nào
@@ -28,6 +29,7 @@ Nếu bạn mới dùng lần đầu, hãy đọc theo thứ tự:
 
 Khi cần:
 
+- [In phả đồ](In-pha-do)
 - [Danh sách thành viên và nhập từ Excel](Danh-sach-va-nhap-du-lieu)
 - [Nhắc ngày giỗ](Nhac-ngay-gio)
 - [Cài đặt và tài khoản](Cai-dat-va-tai-khoan)

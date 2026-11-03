@@ -10,6 +10,7 @@ Trang **Cây gia phả** là trang chính: bên trái là sơ đồ cây, bên p
 - **Đường liền** nối cha mẹ với con. **Đường gạch hồng** nối vợ chồng.
 - Thẻ có nhãn **Bạn** là chính bạn (xem [Đây là tôi](#đây-là-tôi)).
 - Con cái xếp từ trái sang phải theo năm sinh, con cả bên trái.
+- Một người có con với **nhiều vợ (hoặc chồng)**: con của mỗi bà được xếp cạnh nhau, theo thứ tự các bà trên cây, và mỗi cặp có **đường nối riêng** ở độ cao riêng, nên không lẫn con bà này với con bà kia. Khi vợ chồng xếp trên dưới, đường của mỗi cặp đi ra từ cạnh ô của người mẹ.
 
 **Di chuyển:** kéo nền để di chuyển; lăn chuột, hoặc dùng nút **+** / **−** ở góc dưới bên trái, để phóng to, thu nhỏ; nút **⛶** đưa cả cây vừa màn hình. Ô nhỏ ở góc dưới bên phải là bản đồ thu nhỏ của cả cây, có thể kéo để đi nhanh tới một chỗ.
 
@@ -64,11 +65,12 @@ Máy tính và máy tính bảng mặc định dùng **Từ trên xuống** vớ
 
 ## Tải cây về để in
 
-Ô **Tải về** ở góc trên bên phải sơ đồ có hai nút:
+Ô **Tải về** ở góc trên bên phải sơ đồ có ba nút:
 
 - **Ảnh:** tải về tệp PNG.
 - **PDF:** tải về tệp PDF một trang, khổ vừa với cây. Khi in, chọn *Vừa với trang* (Fit to page) để in trên khổ giấy bất kỳ.
+- **Phả đồ:** in cây lên một ảnh nền như khung phả đồ trang trí, với tiêu đề, màu ô và độ rộng ô từng đời tùy chọn, cả họ hoặc từng chi. Xem [In phả đồ](In-pha-do).
 
-Ứng dụng tải **toàn bộ phần cây đang hiện** (không chỉ phần vừa màn hình), với tên cây và ngày tải ở phía trên. Muốn in một nhánh, hãy *xem quanh* người đứng đầu nhánh trước rồi mới tải.
+**Ảnh** và **PDF** tải **toàn bộ phần cây đang hiện** (không chỉ phần vừa màn hình), đúng như trên màn hình, với tên cây và ngày tải ở phía trên. Muốn in một nhánh, hãy *xem quanh* người đứng đầu nhánh trước rồi mới tải.
 
 **Tiếp theo:** [Thêm và sửa thông tin](Them-va-sua-thong-tin)

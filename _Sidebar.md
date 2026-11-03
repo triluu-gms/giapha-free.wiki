@@ -3,6 +3,7 @@
 ### - [Trang chủ](Home)
 ### - [Bắt đầu](Bat-dau)
 ### - [Xem cây gia phả](Xem-cay-gia-pha)
+### - [In phả đồ](In-pha-do)
 ### - [Thêm và sửa thông tin](Them-va-sua-thong-tin)
 ### - [Thành viên và nhập Excel](Danh-sach-va-nhap-du-lieu)
 ### - [Chia sẻ và phân quyền](Chia-se-va-phan-quyen)
