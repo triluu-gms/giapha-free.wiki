@@ -48,6 +48,8 @@ Bấm **Sửa** trong khung thông tin:
 | Chỉ tháng và năm | `1930-04` |
 | Chỉ năm | `1930` |
 
+**Dấu sau tên:** khi đã ghi ngày mất, biểu mẫu có thêm mục **Dấu sau tên** để chọn dấu hiện sau tên người đó trên cây, trong khung thông tin và trên phả đồ: **Dấu thập** (†, mặc định) hoặc **Hoa sen**, hợp với gia đình theo đạo Phật. Mỗi người chọn riêng.
+
 **Ngày theo âm lịch:** nếu cây dùng âm lịch cho ngày mất (xem [Cài đặt](Cai-dat-va-tai-khoan#âm-lịch-và-dương-lịch)), ô ghi là **Ngày mất (âm lịch)**. Bạn gõ ngày âm lịch, ví dụ `2005-07-17` là ngày 17 tháng 7 năm Ất Dậu. Nếu là tháng nhuận, đánh dấu **Tháng nhuận**. Ngay bên dưới hiện ngày dương lịch tương ứng để bạn kiểm tra. Ngày âm lịch không có thật (ví dụ ngày 30 của tháng thiếu) sẽ bị báo lỗi. Với âm lịch, hãy ghi đủ ngày tháng năm, hoặc chỉ năm.
 
 Bấm **Lưu** để lưu, **Hủy** để bỏ.

@@ -6,7 +6,7 @@ Trang **Cây gia phả** là trang chính: bên trái là sơ đồ cây, bên p
 
 ## Đọc sơ đồ
 
-- Mỗi **thẻ** là một người: họ tên và năm sinh, năm mất. Vạch màu bên trái thẻ cho biết giới tính (xanh: nam, hồng: nữ). Người đã mất có thẻ màu xám và dấu † sau tên.
+- Mỗi **thẻ** là một người: họ tên và năm sinh, năm mất. Vạch màu bên trái thẻ cho biết giới tính (xanh: nam, hồng: nữ). Người đã mất có thẻ màu xám và một dấu sau tên: **dấu thập †**, hoặc **hoa sen** nếu đã chọn cho người đó (xem [Thêm và sửa thông tin](Them-va-sua-thong-tin)).
 - **Đường liền** nối cha mẹ với con. **Đường gạch hồng** nối vợ chồng.
 - Thẻ có nhãn **Bạn** là chính bạn (xem [Đây là tôi](#đây-là-tôi)).
 - Con cái xếp từ trái sang phải theo năm sinh, con cả bên trái.
@@ -23,6 +23,14 @@ Khi nút **Xưng hô** đang bật (màu xanh), mỗi thẻ có một nhãn nh�
 Chọn một người khác thì toàn bộ nhãn đổi theo người đó. Ví dụ ở hình dưới, nhãn được tính theo ông *Nguyễn Văn Thành*:
 
 ![Chọn ông Nguyễn Văn Thành: nhãn xưng hô và thông tin chi tiết](images/04-thong-tin-nguoi.png)
+
+## Tìm một người
+
+Ô **Tìm người…** trên thanh công cụ tìm **bất kỳ ai trong cây**, kể cả người đang không hiện trên màn hình:
+
+- Gõ một phần họ tên, **không cần dấu** và không cần đúng thứ tự: *tuat* tìm ra *Nguyễn Tri Tuất*, *oanh nguyen* tìm ra *Nguyễn Thị Ngọc Oanh*. Nếu bạn gõ có dấu, người khớp đúng dấu được xếp lên đầu (gõ *nhẫn* thì *Nhẫn* đứng trước *Nhận*).
+- Danh sách hiện tối đa 8 người, kèm năm sinh, năm mất. Dùng phím mũi tên lên, xuống rồi **Enter**, hoặc bấm vào một người.
+- Chọn xong, cây **xoay quanh người đó** và chọn sẵn họ, nên bạn thấy ngay họ ở đâu và thông tin của họ ở khung bên phải. **Esc** xóa ô tìm.
 
 ## Xem quanh một người, hay xem cả cây
 
@@ -58,7 +66,7 @@ Bấm **Bố cục** trên thanh công cụ để điều chỉnh:
 | --- | --- |
 | **Từ trên xuống** / **Từ trái sang phải** | Mỗi đời là một hàng, hoặc mỗi đời là một cột (hợp với điện thoại cầm dọc: chỉ cần vuốt xuống). |
 | **Vợ chồng xếp trên dưới** | Vợ/chồng nằm ngay dưới người trong họ, nên mỗi cặp chỉ rộng bằng một thẻ. |
-| **Xếp cột anh chị em chưa có con** | Anh chị em chưa có con trong cây được xếp thành cột ngắn, sau những người đã có con. |
+| **Xếp cột anh chị em chưa có con** | Anh chị em chưa có con trong cây được xếp thành cột ngắn, sau những người đã có con. Nếu cả nhà đều chưa có con, cột nằm ngay dưới cha mẹ cho đường nối ngắn gọn. |
 | **Xếp các chi thành nhiều hàng** | Mỗi người con của cụ tổ mở một **chi**, nằm trong một khung riêng có tên (*Chi 1 · Nguyễn Văn Thành*). Các khung xuống dòng cho vừa màn hình. |
 
 Máy tính và máy tính bảng mặc định dùng **Từ trên xuống** với cả ba tùy chọn bật. Điện thoại mặc định dùng **Từ trái sang phải**. Lựa chọn của bạn được ghi nhớ trên từng thiết bị; **Về mặc định cho màn hình này** đưa về như ban đầu. Tắt hết các tùy chọn thì cây trở về kiểu cổ điển, mỗi đời một hàng.

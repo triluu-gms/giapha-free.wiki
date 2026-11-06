@@ -12,6 +12,7 @@
 - **Cách xưng hô kiểu Việt Nam:** chọn một người, cây sẽ ghi cách người đó gọi từng người thân: ông nội, bà ngoại, chú, cô, con dâu, cháu nội…
 - **Âm lịch:** ngày mất (và ngày sinh, nếu muốn) có thể ghi và hiển thị theo âm lịch Việt Nam, kèm năm can chi.
 - **Nhắc ngày giỗ qua email**, trước bao nhiêu ngày tùy bạn chọn.
+- **Họp họ, họp chi:** ghi ngày họp theo âm lịch, xem các buổi sắp tới ngay trên cây, và nhận email nhắc.
 - **Cùng nhau làm gia phả:** mời người thân xem hoặc cùng chỉnh sửa, có thể giới hạn mỗi người chỉ sửa nhánh của mình.
 - **Ảnh chân dung:** chụp bằng điện thoại (kể cả chụp lại ảnh cũ), cắt, xoay, chỉnh thẳng ngay trên trang.
 - **Nhập từ Excel** cả danh sách dài, và **tải cây về** dưới dạng ảnh hoặc PDF để in.
@@ -31,6 +32,7 @@ Khi cần:
 
 - [In phả đồ](In-pha-do)
 - [Danh sách thành viên và nhập từ Excel](Danh-sach-va-nhap-du-lieu)
+- [Họp họ](Hop-ho)
 - [Nhắc ngày giỗ](Nhac-ngay-gio)
 - [Cài đặt và tài khoản](Cai-dat-va-tai-khoan)
 - [Dùng trên điện thoại](Dung-tren-dien-thoai)

@@ -36,10 +36,10 @@ Mỗi nền mẫu đi kèm **vị trí tiêu đề, vị trí cây và các màu
 
 ## Chọn chi
 
-Nếu cây có từ hai chi trở lên, ô **Chi** cho phép in:
+Nếu cây có từ hai chi trở lên, mục **Chi** có danh sách các chi, đánh số và đặt tên như trên trang cây (*Chi 1 · Nguyễn Văn Dũng*), để in:
 
-- **Tất cả các chi**, hoặc
-- **Một chi**, đánh số và đặt tên như trên trang cây (*Chi 1 · Nguyễn Văn Dũng*). Phả đồ một chi gồm cụ tổ (cha mẹ của người đầu chi), người đầu chi cùng toàn bộ con cháu, và vợ hoặc chồng của họ.
+- **Tất cả các chi** (mặc định, khi không đánh dấu chi nào), hoặc
+- **Một hay nhiều chi:** đánh dấu các chi muốn in, ví dụ Chi 1 và Chi 3. Phả đồ gồm cụ tổ (cha mẹ của người đầu chi), người đầu mỗi chi cùng toàn bộ con cháu, và vợ hoặc chồng của họ. Mỗi chi giữ nguyên số của nó trong cả cây.
 
 Ít người hơn nên mỗi ô in to và dễ đọc hơn:
 
@@ -60,7 +60,7 @@ Chọn bốn màu cho các ô người:
 | Màu | Dùng cho |
 | --- | --- |
 | **Nền ô** | Nền của mỗi ô. |
-| **Tên** | Họ tên (người đã mất có dấu † sau tên). |
+| **Tên** | Họ tên, và dấu sau tên của người đã mất (dấu thập † hoặc hoa sen). |
 | **Ngày tháng** | Năm sinh, năm mất. |
 | **Đường nối và viền** | Đường nối cha mẹ với con (liền), vợ chồng (gạch), viền ô và khung chi. |
 
@@ -70,11 +70,12 @@ Mặc định là ô đỏ, tên màu kem, ngày tháng màu vàng. Với nền 
 
 Bốn lề **Trên**, **Phải**, **Dưới**, **Trái** của ô đặt cây, cũng tính theo phần trăm ảnh. Trong bản xem trước, ô này là **nét đứt xanh**. Hãy chỉnh cho ô nằm **bên trong viền khung**: cây được thu phóng cho vừa ô và đặt ở giữa.
 
-## Độ rộng ô theo đời
+## Cỡ ô theo đời
 
-Bốn thanh trượt: **Đời 1**, **Đời 2**, **Đời 3** và **Đời 4 trở đi**, từ 40% đến 300% độ rộng ô trên trang cây. Mặc định là 200%, 150%, 115% và 85%: các đời đầu ít người nên ô rộng, nổi bật; các đời sau đông người nên ô hẹp lại.
+Bốn thanh trượt: **Đời 1**, **Đời 2**, **Đời 3** và **Đời 4 trở đi**, từ 40% đến 300% ô trên trang cây. Mặc định là 200%, 150%, 115% và 85%: các đời đầu ít người nên ô lớn, nổi bật; các đời sau đông người nên ô nhỏ lại.
 
-- Chỉ **độ rộng** thay đổi; mọi ô giữ **chiều cao** như trên trang cây. Chữ to lên một chút ở ô rộng và nhỏ lại ở ô hẹp; tên quá dài được rút gọn bằng dấu "…".
+- Thanh trượt đổi **cả ô**: chiều rộng, chiều cao và cỡ chữ cùng to lên hay nhỏ đi. Ở 100%, chữ đã to hơn trên trang cây cho dễ đọc khi in; chữ không bao giờ nhỏ hơn một nửa.
+- Tên **luôn hiện đầy đủ**: tên dài được **xuống dòng**, và ô đó cao thêm cho vừa; không bao giờ bị cắt bằng dấu "…".
 - Ô rộng hơn thì cây **tự giãn ra** cho đủ chỗ, vẫn giữ nguyên bố cục: các ô không bao giờ chồng lên nhau hay đè lên đường nối.
 - Muốn các đời đầu nổi bật hơn nữa, thử 300%, 200%, 120% và 60%.
 
@@ -97,7 +98,7 @@ Bấm **Ảnh** (tệp PNG) hoặc **PDF** ở cuối khung.
 - ảnh nền: một nền mẫu, hoặc ảnh của bạn (được tải lên kho ảnh của cây, chỉ thành viên mới mở được),
 - vị trí tiêu đề và vị trí cây,
 - màu tiêu đề và các màu ô,
-- độ rộng ô theo đời.
+- cỡ ô theo đời.
 
 **Không lưu:** nội dung tiêu đề và dòng phụ, chi đã chọn và cỡ cây, vì chúng tùy từng lần in.
 
